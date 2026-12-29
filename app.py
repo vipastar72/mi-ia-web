@@ -20,6 +20,7 @@ model = load_my_model()
 canvas_result = st_canvas(
     fill_color="white", stroke_width=20, stroke_color="white",
     background_color="black", height=280, width=280, drawing_mode="freedraw", key="canvas",
+    return_image_data=True,
 )
 
 # 3. Procesar el dibujo y predecir
